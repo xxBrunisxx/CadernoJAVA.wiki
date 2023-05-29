@@ -5,6 +5,9 @@
   }
 }
 
+# 2- Variáveis ​​java
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Main.java
+
 **Atividade Main.java**
 
 class Main {
