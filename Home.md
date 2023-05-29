@@ -10,33 +10,13 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Main.java
 
 
 # 3 - Ola Mundo Kotlin e variáveis
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Main.kt
 
+# 4 - Operadores matemáticos Kotlin
 
+    
+# 5 - Condição if else kotlin
 
-
-
-    float myFloatNum = 360.2f;
-    char myLetter = 'R';
-    boolean myBool = true;
-    String myText = "Eu amo ser garota de programa";
-    System.out.println(myNum);
-    System.out.println(myFloatNum);
-    System.out.println(myLetter);
-    System.out.println(myBool);
-    System.out.println(myText);
-    System.out.println(myText + myBool);
-    //parte dois do codigo
-    System.out.println(myText + myBool);
-    int x = 5;
-    float y = x; 
-    System.out.println(x);
-    System.out.println(y);
-    double myDouble = 9.78d;
-    int myInt = (int) myDouble;
-    System.out.println (myDouble);
-    System.out.println (myInt);
-  }
-}
 
 
 **Atividade 4 **
