@@ -36,3 +36,23 @@ class Main {
     System.out.println (myInt);
   }
 }
+
+
+**Atividade 4 **
+
+//perguntar para usuário qual a idade 
+
+fun main (){
+println ("Qual sua idade?")
+var idade = readLine()!!
+  println("sua idade é:"+ idade)
+  //
+  val num = idade.toInt()
+
+  if(num >=18) {
+  println ("Você é maior de idade")
+  }else{
+  println("Você é menor de idade")
+  }
+
+} 
