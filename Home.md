@@ -1,4 +1,5 @@
 # 1- java - Olá Mundo
+
  public class Main {
   public static void main(String[] args) {
     System.out.println("Hello World");
@@ -13,27 +14,7 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Main.java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Main.kt
 
 # 4 - Operadores matemáticos Kotlin
-
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/opmatem%C3%A1ticos.kt
     
 # 5 - Condição if else kotlin
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/condi%C3%A7ao
-
-
-**Atividade 4 **
-
-//perguntar para usuário qual a idade 
-
-fun main (){
-println ("Qual sua idade?")
-var idade = readLine()!!
-  println("sua idade é:"+ idade)
-  //
-  val num = idade.toInt()
-
-  if(num >=18) {
-  println ("Você é maior de idade")
-  }else{
-  println("Você é menor de idade")
-  }
-
-} 
