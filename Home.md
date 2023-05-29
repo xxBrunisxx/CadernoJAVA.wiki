@@ -1,10 +1,9 @@
-**ATIVIDADE 1 JAVA**
-
-public class Ola{
-    public static void main (String[]args){
-        Sistem.out.println ("Ola Mundo");
-    }
-}  
+# 1- java - Olá Mundo
+ ## public class Ola {
+##    public static void main(String[] args) {
+##      System.out.println("Olá Mundo");
+##    }
+##  }
 
 **Atividade Main.java**
 
