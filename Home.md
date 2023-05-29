@@ -16,7 +16,7 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Main.kt
 
     
 # 5 - Condição if else kotlin
-
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/condi%C3%A7ao
 
 
 **Atividade 4 **
