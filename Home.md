@@ -8,14 +8,13 @@
 # 2- Variáveis ​​java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Main.java
 
-**Atividade Main.java**
 
-class Main {
-  public static void main(String[] args) {
-    System.out.println("Olá Mundo!");
-    int num = 5;
-    System.out.println(num);
-    int myNum = -2;
+# 3 - Ola Mundo Kotlin e variáveis
+
+
+
+
+
     float myFloatNum = 360.2f;
     char myLetter = 'R';
     boolean myBool = true;
