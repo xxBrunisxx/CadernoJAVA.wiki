@@ -20,6 +20,7 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/opmatem%C3%A1ticos.kt
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/condi%C3%A7ao
 
 # 6 - Classe kotlin
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Classek
 
 # 7 Classe Java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava 
