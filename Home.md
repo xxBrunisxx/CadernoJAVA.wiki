@@ -24,3 +24,6 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Classek
 
 # 7 Classe Java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava 
+
+ # 8 Classe Java
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava
