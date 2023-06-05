@@ -19,11 +19,11 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/opmatem%C3%A1ticos.kt
 # 5 - Condição if else kotlin
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/condi%C3%A7ao
 
-# 6 - Classe kotlin
+# 6 - Clásse kotlin
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Classek
 
-# 7 Classe Java
+# 7 Clásse Java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava 
 
- # 8 Classe Java
+ # 8 Métodos Java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava
