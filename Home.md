@@ -27,3 +27,6 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava
 
  # 8 Métodos Java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava
+
+#  9 Variáveis booleana Kotlin
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Variaveisboolean.kt
