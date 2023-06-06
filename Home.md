@@ -22,11 +22,11 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/condi%C3%A7ao
 # 6 - Clásse kotlin
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Classek
 
-# 7 Clásse Java
+# 7  - Clásse Java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava 
 
- # 8 Métodos Java
+ # 8 - Métodos Java
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classejava
 
-#  9 Variáveis booleana Kotlin
+#  9 - Variáveis booleana Kotlin
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Variaveisboolean.kt
