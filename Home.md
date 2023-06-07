@@ -33,3 +33,6 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/Variaveisboolean.kt
 
 #  10 - Funções Kotlin
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/fun%C3%A7%C3%B5akt2
+
+# 11 - Funções Kotlin.3
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/FUN%C3%87%C3%95ES.3KT
