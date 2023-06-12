@@ -36,3 +36,6 @@ https://github.com/xxBrunisxx/CadernoJAVA/blob/main/fun%C3%A7%C3%B5akt2
 
 # 11 - Funções Kotlin.3
 https://github.com/xxBrunisxx/CadernoJAVA/blob/main/FUN%C3%87%C3%95ES.3KT
+
+# 12 - Classes K2
+https://github.com/xxBrunisxx/CadernoJAVA/blob/main/classesK2
